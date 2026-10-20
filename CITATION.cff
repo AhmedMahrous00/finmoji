@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the accompanying paper."
+title: "FinMoji replication scripts"
+type: software
+authors:
+  - family-names: Mahrous
+    given-names: Ahmed
+repository-code: "https://github.com/AhmedMahrous00/finmoji"
+preferred-citation:
+  type: article
+  title: "FinMoji: A Framework for Emoji-driven Sentiment Analysis in Financial Social Media"
+  authors:
+    - family-names: Mahrous
+      given-names: Ahmed
+    - family-names: Schneider
+      given-names: Jens
+    - family-names: Di Pietro
+      given-names: Roberto
+  year: 2026
+  doi: "10.1145/3829331"
+  url: "https://doi.org/10.1145/3829331"
+  journal: "ACM Transactions on the Web"
+  volume: "20"
+  issue: "3"
+  start: "1"
+  end: "30"
